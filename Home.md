@@ -9,6 +9,7 @@ I also wanted it to kind of match the gauges already in the car - so found a swe
 Of course it evolved as soon as an arduino was used as it meant I could also drive a small screen
 
 I chose an SSD1306 screen, not ideal for bright daylight, but works great
+
 The gauge I chose is however perfect - and I added a DAC to drive it from the arduino as it didn't like the PWM output from the arduino digtial pin
 
 I am not a coder, nor am I a hardware guy...so please be kind
