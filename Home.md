@@ -20,4 +20,5 @@ I have included some STLs of the case I made which houses the screen, arduino na
 I will be adding more as I am about to build another for my Dad as his requirements are slightly different
 
 (will all be housed in a box, including the gauge as a standalone setup)
+
 I am wishing I had documented my build as I made mine...hence this burst of inspiration to share it to this page
