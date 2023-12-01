@@ -16,7 +16,7 @@ I am not a coder, nor am I a hardware guy...so please be kind
 
 I will try and get as much info on here incase anyone else wants to make their own
 
-I have included some STLs of the case I made which houses the screen, arduino regulator and the DAC
+I have included some STLs of the case I made which houses the screen, arduino nano, regulator and the DAC
 I will be adding more as I am about to build another for my Dad as his requirements are slightly different
 
 (will all be housed in a box, including the gauge as a standalone setup)
