@@ -22,3 +22,28 @@ I will be adding more as I am about to build another for my Dad as his requireme
 (will all be housed in a box, including the gauge as a standalone setup)
 
 I am wishing I had documented my build as I made mine...hence this burst of inspiration to share it to this page
+
+
+Hardware
+Arduino Nano
+SSD1306 display
+MCP4725 DAC
+5v regulator circuit
+Narrowband gauge expecting 0-1v input (52mm)
+
+The Spartan2 wideband controller puts out a 0-5v linear output on the green wire - this goes to pin A0 on the nano
+The value of A0 is read, and this value is converted into volts (input_voltage = (analog_value * 5) / 1024.0;)
+This voltage is then converted into an AFR (afr= ((input_voltage / 0.5)+10);)
+This also get converted into the values the DAC would need to display a sane gauge reading (gauge = ((afr - 10)/(20-10))*(0-4095)+4095;)
+
+This stage took a bit of experimentation to get the uncalibrated cheap gauge (with no actual scale - just rich stoich and lean areas) to put the needle where seemed sane for the input value
+Lots of back and forth feeding the arduino nano a known voltage at pin A0 and seeing where the needle went adjusting the code to suit
+
+the output is then sent to the gauge, the display is then updated - and serial data is spat out if you hook the arduino to a serial monitor for debugging...rinse and repeat
+
+
+
+
+
+
+
