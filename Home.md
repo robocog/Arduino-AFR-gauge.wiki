@@ -24,12 +24,18 @@ I will be adding more as I am about to build another for my Dad as his requireme
 I am wishing I had documented my build as I made mine...hence this burst of inspiration to share it to this page
 
 
-Hardware
+Hardware:
+
 Arduino Nano
+
 SSD1306 display
+
 MCP4725 DAC
+
 5v regulator circuit
+
 Narrowband gauge expecting 0-1v input (52mm)
+
 
 The Spartan2 wideband controller puts out a 0-5v linear output on the green wire - this goes to pin A0 on the nano
 The value of A0 is read, and this value is converted into volts (input_voltage = (analog_value * 5) / 1024.0;)
